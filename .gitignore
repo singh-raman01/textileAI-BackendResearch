@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Data (Strictly ignore raw and processed images/CSVs)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Machine Learning Artifacts & Weights
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+models/
+logs/
+runs/
