@@ -1,0 +1,20 @@
+# Core Data & Processing
+numpy
+pandas
+matplotlib
+pillow
+tqdm
+
+# Deep Learning (Core)
+torch
+torchvision
+torchaudio
+transformers
+# Note: For Mac (MPS acceleration), these will pull the correct versions automatically.
+
+# Search & OCR
+faiss-cpu
+rapidocr-onnxruntime
+onnxruntime
+opencv-python-headless
+psutil
